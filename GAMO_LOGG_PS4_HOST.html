@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GAMO LOGG | PS4 HOST</title>
+<style>
+:root{--blue:#061b78;--cyan:#16baff;--gold:#ffd12d;--panel:#092b91}
+*{box-sizing:border-box} body{margin:0;background:radial-gradient(ellipse at 50% 35%,#1267e8 0,#071d7b 48%,#020833 100%);color:#fff;font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 4%;border-bottom:2px solid #178bff;background:#020a36cc}
+.brand{font-size:clamp(22px,4vw,42px);font-weight:900;letter-spacing:1px}.brand span{color:var(--gold)}
+.status{font-weight:bold;color:#ffe34e;font-size:clamp(14px,2vw,22px)}
+main{max-width:1150px;margin:auto;padding:26px 18px}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:230px}
+.hero h1{font-size:clamp(34px,6vw,68px);margin:0;text-shadow:0 5px 0 #03104b}.hero h1 span{color:var(--gold)}
+.hero p{font-size:clamp(18px,3vw,27px);font-weight:bold;color:#ffe24b;margin:12px 0}
+.console{font-size:clamp(70px,12vw,130px);filter:drop-shadow(0 10px 10px #0008)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.tile{background:linear-gradient(145deg,#1249b5,#061653);border:2px solid #168dff;border-radius:16px;min-height:135px;padding:18px 10px;color:white;cursor:pointer;font-size:18px;font-weight:bold;box-shadow:0 8px 20px #0005;transition:.15s}
+.tile:hover,.tile:focus{outline:3px solid #65eaff;transform:translateY(-2px);background:linear-gradient(145deg,#1474e9,#09236c)}
+.tile b{display:block;font-size:38px;margin-bottom:9px;color:#fff}
+.tile small{display:block;color:#c9eaff;font-size:13px;margin-top:6px}
+.panel{display:none;margin-top:18px;padding:20px;border:1px solid #38baff;border-radius:14px;background:#03134de8;line-height:1.8}
+.panel.show{display:block}.panel h2{color:var(--gold);margin-top:0}
+.note{color:#d6e9ff;font-size:14px}.actions{display:flex;flex-wrap:wrap;gap:10px}
+.action{border:1px solid #48caff;border-radius:10px;background:#0a3ca4;color:white;padding:10px 16px;font-weight:bold;cursor:pointer}
+footer{margin-top:28px;padding:15px;text-align:center;border-top:1px solid #318fff;color:#d5e7ff}
+@media(max-width:650px){.hero{min-height:180px}.console{font-size:65px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:115px;font-size:15px}.tile b{font-size:30px}}
+</style>
+</head>
+<body>
+<header><div class="brand">👑 GAMO <span>LOGG</span></div><div class="status">PS4 · 14.05 · GoldHEN</div></header>
+<main>
+<section class="hero">
+ <div><h1>GAMO <span>LOGG</span></h1><p>بوابة التعديل والألعاب</p><div>مرحباً بك في عالم GAMO LOGG 🎮</div></div>
+ <div class="console" aria-label="PlayStation 4">🎮</div>
+</section>
+<section class="grid" aria-label="القائمة الرئيسية">
+ <button class="tile" data-panel="gold"><b>🎮</b>GoldHEN<small>معلومات التفعيل</small></button>
+ <button class="tile" data-panel="packages"><b>📦</b>إدارة الألعاب<small>ملفات PKG</small></button>
+ <button class="tile" data-panel="files"><b>📁</b>مدير الملفات<small>ملفات الجهاز</small></button>
+ <button class="tile" data-panel="tools"><b>🛠️</b>أدوات التعديل<small>الأدوات المتاحة</small></button>
+ <button class="tile" data-panel="settings"><b>⚙️</b>الإعدادات<small>إعدادات الصفحة</small></button>
+ <button class="tile" data-panel="ps3"><b>🎮</b>قسم PS3<small>ألعاب ومعلومات</small></button>
+</section>
+<section id="gold" class="panel"><h2>GoldHEN · PS4 14.05</h2><p>هذه الواجهة جاهزة للتصميم، لكن تشغيل GoldHEN يحتاج ربط ملف الاستضافة بملفات Payload موثوقة ومتوافقة مع إصدار جهازك.</p><p class="note">لم يتم تضمين أي Payload أو كود استغلال داخل هذه الصفحة.</p></section>
+<section id="packages" class="panel"><h2>إدارة الألعاب</h2><p>قسم مخصص لعرض إرشادات تثبيت ملفات PKG وإدارتها. لا يبدأ التثبيت تلقائياً.</p></section>
+<section id="files" class="panel"><h2>مدير الملفات</h2><p>واجهة تعريفية لقسم إدارة الملفات. يلزم ربط أداة متوافقة حتى تنفذ عمليات فعلية على الجهاز.</p></section>
+<section id="tools" class="panel"><h2>أدوات التعديل</h2><p>يمكن إضافة أدوات موثوقة ومتوافقة هنا بعد تحديد ملفاتها ومصدرها.</p></section>
+<section id="settings" class="panel"><h2>إعدادات الصفحة</h2><div class="actions"><button class="action" onclick="document.body.style.fontSize='larger'">تكبير النص</button><button class="action" onclick="document.body.style.fontSize=''" >حجم النص الافتراضي</button></div></section>
+<section id="ps3" class="panel"><h2>قسم PlayStation 3</h2><p>مساحة خاصة بروابط ومعلومات أدوات PS3، وتضاف إليها الأدوات بعد تحديدها.</p></section>
+<footer>GAMO LOGG · PS4 HOST · 14.05 GoldHEN<br><span class="note">واجهة تجريبية قابلة للتخصيص — لا تحتوي على ملفات تفعيل.</span></footer>
+</main>
+<script>
+document.querySelectorAll('[data-panel]').forEach(button=>button.addEventListener('click',()=>{
+ const target=document.getElementById(button.dataset.panel);
+ document.querySelectorAll('.panel').forEach(p=>p.classList.remove('show'));
+ target.classList.add('show');
+ target.scrollIntoView({behavior:'smooth',block:'nearest'});
+}));
+</script>
+</body></html>
